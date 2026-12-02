@@ -33,6 +33,8 @@ It can operate as a standalone access control system using its own Wi-Fi access 
 - 4x4 keypad
 - Door entry sensor
 - Power supply
+- buzzer
+- -battery
 
 ## GPIO Configuration
 
@@ -42,11 +44,12 @@ GPIO are configures as in the scamatic digram and code.
 ## Working Principle
 
 1. The ESP32 initializes its wireless access point.
-2. Users connect to the ESP32 network.
+2. Users connect to the ESP32 network to setup admin and password.
 3. Access requests are processed by the microcontroller.
-4. The servo motor changes position to lock or unlock the door.
+4. The solenoid changes position to lock or unlock the door.
 5. Sensors monitor motion and door activity.
 6. The status LED provides visual feedback.
+7. uses multi tasking  by using thread library
 
 ## Technologies Used
 
